@@ -51,11 +51,11 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
   const leadershipTeam = [
     {
       role: "Owner & Founder",
-      name: "Eshban Oliver",
+      name: "James Matthews",
       badge: "Founder & Owner",
       badgeColor: "bg-[#FA7D3C]/10 text-[#FA7D3C] border-[#FA7D3C]/30",
       avatarBg: "from-[#093965] to-[#2E8D9F]",
-      initials: "EO",
+      initials: "JM",
       focus: "Strategic Vision & Global Partnerships",
       bio: "Guides the overarching vision of Staff Clicks, establishing high-performance operations in Ajmer to deliver dependable, cross-border workforce solutions to international enterprises.",
       responsibilities: [
@@ -70,11 +70,11 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
     },
     {
       role: "Chief Executive Officer",
-      name: "Chief Executive Officer",
+      name: "Sonu Ranka",
       badge: "Executive Leadership (CEO)",
       badgeColor: "bg-[#093965]/10 text-[#093965] border-[#093965]/20",
       avatarBg: "from-[#2E8D9F] to-[#093965]",
-      initials: "CEO",
+      initials: "SR",
       focus: "Operational Delivery & Enterprise Scaling",
       bio: "Directs international workforce deployment, strict SLA performance governance, and seamless service execution across North America, Europe, and Asia-Pacific.",
       responsibilities: [
@@ -89,11 +89,11 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
     },
     {
       role: "Chief Technology Officer",
-      name: "Chief Technology Officer",
+      name: "Jagatdeep Gill",
       badge: "Technology & Systems (CTO)",
       badgeColor: "bg-purple-500/10 text-purple-700 border-purple-200",
       avatarBg: "from-purple-700 to-[#093965]",
-      initials: "CTO",
+      initials: "JG",
       focus: "Infrastructure, Automation & Data Security",
       bio: "Leads technical infrastructure, robust NDA and data encryption frameworks, and digital workflow tools to ensure ironclad confidentiality and zero operational latency.",
       responsibilities: [
