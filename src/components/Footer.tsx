@@ -33,11 +33,11 @@ export default function Footer({ onOpenConsultation }: FooterProps): React.JSX.E
           </div>
           <div className="flex flex-wrap items-center gap-3 shrink-0">
             <a
-              href="mailto:staffclicks@gmail.com"
+              href="mailto:info@staffclicks.us"
               className="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/20 transition-all flex items-center gap-2"
             >
               <Mail className="w-4 h-4 text-[#FA7D3C]" />
-              staffclicks@gmail.com
+              info@staffclicks.us
             </a>
             <button
               onClick={onOpenConsultation}
