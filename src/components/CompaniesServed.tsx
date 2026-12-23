@@ -38,37 +38,6 @@ export default function CompaniesServed({ onOpenConsultation }: CompaniesServedP
         </p>
       </div>
 
-      {/* Infinite Logo Marquee Strip */}
-      <div className="relative overflow-hidden py-4 rounded-2xl bg-slate-900 border border-slate-800 shadow-md">
-        <div className="absolute left-0 inset-y-0 w-16 bg-gradient-to-r from-slate-900 to-transparent z-10 pointer-events-none"></div>
-        <div className="absolute right-0 inset-y-0 w-16 bg-gradient-to-l from-slate-900 to-transparent z-10 pointer-events-none"></div>
-
-        <div className="flex items-center gap-6 animate-marquee whitespace-nowrap">
-          {[...COMPANIES_SERVED, ...COMPANIES_SERVED].map((company, index) => (
-            <div
-              key={`${company.id}-${index}`}
-              className="inline-flex items-center gap-3 px-5 py-2.5 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 transition-colors shrink-0"
-            >
-              <div
-                className="w-8 h-8 rounded-lg flex items-center justify-center font-black text-xs text-white shadow-xs"
-                style={{ backgroundColor: company.brandColor }}
-              >
-                {company.logoLetter}
-              </div>
-              <div className="text-left">
-                <div className="text-xs font-bold text-white flex items-center gap-1.5">
-                  <span>{company.name}</span>
-                  <span className="text-[11px]">{company.flag}</span>
-                </div>
-                <div className="text-[10px] text-slate-400 font-medium">
-                  {company.industry}
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
       {/* Category Filter Tabs */}
       <div className="flex items-center justify-center gap-2 overflow-x-auto no-scrollbar pb-1">
         {categories.map((cat) => {
