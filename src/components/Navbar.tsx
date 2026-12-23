@@ -95,7 +95,7 @@ export default function Navbar({ onOpenConsultation }: NavbarProps): React.JSX.E
               <span className="hidden xs:inline">Support:</span>
             </span>
             <span className="text-slate-300 shrink-0">
-              <strong className="text-white">Ajmer</strong>
+              <strong className="text-white">Udaipur</strong>
             </span>
             <span className="text-slate-500">•</span>
             <span className="text-slate-300 shrink-0">

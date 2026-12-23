@@ -51,7 +51,7 @@ export default function TermsOfService(): React.JSX.Element {
 
         <h3 className="text-lg font-bold text-[#093965] pt-2">5. Governing Law</h3>
         <p>
-          These terms and agreements shall be governed by and construed in accordance with applicable laws, with primary operations situated in Ajmer, India, while honoring contractual commitments entered into with international enterprise clients in the USA, Canada, United Kingdom, Singapore, Australia, and globally.
+          These terms and agreements shall be governed by and construed in accordance with applicable laws, with primary operations situated in Udaipur, India, while honoring contractual commitments entered into with international enterprise clients in the USA, Canada, United Kingdom, Singapore, Australia, and globally.
         </p>
 
         <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm space-y-1.5">

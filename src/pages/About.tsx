@@ -44,7 +44,7 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
     "Strict Non-Disclosure Agreements (NDAs) protecting all client proprietary information",
     "Direct integration into your existing communication stack (Slack, Teams, Email, Zoom)",
     "No lock-in contracts: scale support hours up or down based on genuine workflow needs",
-    "Continuous skill enhancement and workflow audits supervised from our Ajmer delivery hub",
+    "Continuous skill enhancement and workflow audits supervised from our Udaipur delivery hub",
     "Transparent end-of-day reporting with itemized task time allocations"
   ];
 
@@ -57,7 +57,7 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
       avatarBg: "from-[#093965] to-[#2E8D9F]",
       initials: "JM",
       focus: "Strategic Vision & Global Partnerships",
-      bio: "Guides the overarching vision of Staff Clicks, establishing high-performance operations in Ajmer to deliver dependable, cross-border workforce solutions to international enterprises.",
+      bio: "Guides the overarching vision of Staff Clicks, establishing high-performance operations in Udaipur to deliver dependable, cross-border workforce solutions to international enterprises.",
       responsibilities: [
         "Global Strategy & Expansion",
         "Strategic Partnerships & Key Accounts",
@@ -123,7 +123,7 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
           </h1>
 
           <p className="text-lg sm:text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto">
-            Staff Clicks is a specialized Virtual Assistance & Business Process Outsourcing company dedicated to helping growing companies across Ajmer, USA, Canada, Singapore, Australia, and the United Kingdom scale efficiently with reliable remote staffing.
+            Staff Clicks is a specialized Virtual Assistance & Business Process Outsourcing company dedicated to helping growing companies across Udaipur, USA, Canada, Singapore, Australia, and the United Kingdom scale efficiently with reliable remote staffing.
           </p>
         </div>
       </section>
@@ -200,10 +200,10 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
                 Delivery Center Overview
               </span>
               <h2 className="text-3xl sm:text-4xl font-extrabold leading-tight">
-                Grounded in Ajmer, Connected Globally
+                Grounded in Udaipur, Connected Globally
               </h2>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                Headquartered with our primary operations center in <strong>Ajmer, Rajasthan (India)</strong>, Staff Clicks combines rich regional talent with international management standards. We support clients located across <strong>Ajmer, USA, Canada, Singapore, Australia, and the United Kingdom</strong>, enabling businesses to leverage high-caliber staffing without geographic boundaries.
+                Headquartered with our primary operations center in <strong>Udaipur, Rajasthan (India)</strong>, Staff Clicks combines rich regional talent with international management standards. We support clients located across <strong>Udaipur, USA, Canada, Singapore, Australia, and the United Kingdom</strong>, enabling businesses to leverage high-caliber staffing without geographic boundaries.
               </p>
 
               <div className="space-y-3 pt-2">
@@ -237,7 +237,7 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
 
                   <div className="pb-3 border-b border-slate-700">
                     <span className="text-slate-400 block text-xs">Primary Markets Served:</span>
-                    <span className="font-semibold text-white">Ajmer, USA, Canada, Singapore, Australia & UK</span>
+                    <span className="font-semibold text-white">Udaipur, USA, Canada, Singapore, Australia & UK</span>
                   </div>
 
                   <div className="pb-3 border-b border-slate-700">
@@ -273,7 +273,7 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
         <SectionHeader
           badge="Executive Leadership"
           title="Meet the Leadership Guiding Staff Clicks"
-          subtitle="The visionary strategists, operational leaders, and technology architects dedicated to empowering your business with world-class remote staffing from our Ajmer delivery hub."
+          subtitle="The visionary strategists, operational leaders, and technology architects dedicated to empowering your business with world-class remote staffing from our Udaipur delivery hub."
         />
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

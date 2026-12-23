@@ -152,7 +152,7 @@ export default function Home({ onOpenConsultation }: HomeProps): React.JSX.Eleme
               <div className="inline-flex flex-wrap items-center gap-2 p-1.5 px-3.5 rounded-full bg-white border border-slate-200/90 shadow-xs text-xs font-semibold text-slate-700">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
                 <span className="text-[#093965] font-extrabold">Serving Businesses In:</span>
-                <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 font-bold">Ajmer</span>
+                <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 font-bold">Udaipur</span>
                 <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 font-bold">USA</span>
                 <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 font-bold">Canada</span>
                 <span className="px-2 py-0.5 rounded-md bg-slate-100 text-slate-800 font-bold">Singapore</span>
@@ -256,7 +256,7 @@ export default function Home({ onOpenConsultation }: HomeProps): React.JSX.Eleme
                       <div className="p-2 sm:p-2.5 rounded-xl bg-slate-900/70 border border-[#2E8D9F]/60 transition-all hover:border-emerald-400/70">
                         <div className="flex items-center justify-center gap-1.5">
                           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                          <span className="text-xs font-bold text-[#3cb4cb]">Ajmer</span>
+                          <span className="text-xs font-bold text-[#3cb4cb]">Udaipur</span>
                         </div>
                         <div className="text-[10px] text-slate-300 mt-0.5">IST • Delivery Hub</div>
                         <div className="text-[9px] font-semibold text-emerald-400 mt-0.5">Active Sync</div>
@@ -420,7 +420,7 @@ export default function Home({ onOpenConsultation }: HomeProps): React.JSX.Eleme
                   <div className="pt-4 border-t border-white/20 space-y-3">
                     <div className="flex items-center gap-3 text-xs sm:text-sm text-slate-100">
                       <CheckCircle2 className="w-4 h-4 text-[#FA7D3C] shrink-0" />
-                      <span>Delivery oversight from Ajmer operations hub</span>
+                      <span>Delivery oversight from Udaipur operations hub</span>
                     </div>
                     <div className="flex items-center gap-3 text-xs sm:text-sm text-slate-100">
                       <CheckCircle2 className="w-4 h-4 text-[#FA7D3C] shrink-0" />
@@ -753,7 +753,7 @@ export default function Home({ onOpenConsultation }: HomeProps): React.JSX.Eleme
         <SectionHeader
           badge="Cross-Border Delivery"
           title="Supporting Businesses Across Borders"
-          subtitle="Whether you need operational assistance in the USA, Canada, United Kingdom, Singapore, Australia, or managed execution from our Ajmer delivery hub, Staff Clicks is built to support distributed business operations."
+          subtitle="Whether you need operational assistance in the USA, Canada, United Kingdom, Singapore, Australia, or managed execution from our Udaipur delivery hub, Staff Clicks is built to support distributed business operations."
         />
 
         <div className="mt-12">
@@ -774,7 +774,7 @@ export default function Home({ onOpenConsultation }: HomeProps): React.JSX.Eleme
           </h3>
 
           <p className="text-sm sm:text-base text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            At Staff Clicks, we believe in honest partnerships without inflated metrics or fabricated claims. We measure our success through SLA compliance, daily task visibility, rigorous NDA protections, and consistent communication with every client across Ajmer, USA, Canada, Singapore, Australia, and the United Kingdom.
+            At Staff Clicks, we believe in honest partnerships without inflated metrics or fabricated claims. We measure our success through SLA compliance, daily task visibility, rigorous NDA protections, and consistent communication with every client across Udaipur, USA, Canada, Singapore, Australia, and the United Kingdom.
           </p>
 
           <div className="pt-4 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto text-left">
@@ -856,7 +856,7 @@ export default function Home({ onOpenConsultation }: HomeProps): React.JSX.Eleme
             </div>
 
             <p className="text-xs text-slate-300 pt-2">
-              Serving businesses across Ajmer, USA, Canada, Singapore, Australia & UK. Rapid onboarding with no hidden platform fees.
+              Serving businesses across Udaipur, USA, Canada, Singapore, Australia & UK. Rapid onboarding with no hidden platform fees.
             </p>
           </div>
         </div>

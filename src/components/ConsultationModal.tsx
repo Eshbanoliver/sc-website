@@ -49,7 +49,7 @@ export default function ConsultationModal({ isOpen, onClose, prefilledService = 
             Build Your Dedicated Remote Team
           </h2>
           <p className="mt-1 text-slate-200 text-xs sm:text-sm">
-            Discuss your requirements with our staffing advisors. Serving Ajmer, USA, Canada, Singapore, Australia & UK.
+            Discuss your requirements with our staffing advisors. Serving Udaipur, USA, Canada, Singapore, Australia & UK.
           </p>
         </div>
 

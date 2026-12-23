@@ -102,7 +102,7 @@ export default function ServiceDetail({ onOpenConsultation }: ServiceDetailProps
                   </div>
                   <div>
                     <span className="text-slate-400 block text-xs">Primary Markets:</span>
-                    <span className="font-semibold text-white">Ajmer, USA, Canada, Singapore, Australia & United Kingdom</span>
+                    <span className="font-semibold text-white">Udaipur, USA, Canada, Singapore, Australia & United Kingdom</span>
                   </div>
                 </div>
 

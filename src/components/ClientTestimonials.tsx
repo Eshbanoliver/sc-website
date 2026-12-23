@@ -10,7 +10,7 @@ export default function ClientTestimonials({ onOpenConsultation }: ClientTestimo
   const [selectedFilter, setSelectedFilter] = useState<string>("All");
   const [currentIndex, setCurrentIndex] = useState<number>(0);
 
-  const countries = ["All", "USA", "Canada", "United Kingdom", "Singapore", "Australia", "Ajmer (India)"];
+  const countries = ["All", "USA", "Canada", "United Kingdom", "Singapore", "Australia", "Udaipur (India)"];
 
   const filteredTestimonials = selectedFilter === "All"
     ? TESTIMONIALS

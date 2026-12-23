@@ -125,7 +125,7 @@ export default function Contact(): React.JSX.Element {
                       Client Service Markets
                     </span>
                     <span className="text-base font-bold text-[#093965] block">
-                      Ajmer, USA, Canada, Singapore, Australia & UK
+                      Udaipur, USA, Canada, Singapore, Australia & UK
                     </span>
                     <p className="text-xs text-slate-500 mt-0.5">
                       Synchronized remote support across North American, European, and Asia-Pacific business hours

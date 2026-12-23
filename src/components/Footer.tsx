@@ -62,7 +62,7 @@ export default function Footer({ onOpenConsultation }: FooterProps): React.JSX.E
             </Link>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              Staff Clicks is a modern Virtual Assistance & Business Process Outsourcing company helping businesses across Ajmer, USA, Canada, Singapore, Australia, and the United Kingdom streamline everyday operations with reliable, skilled remote professionals.
+              Staff Clicks is a modern Virtual Assistance & Business Process Outsourcing company helping businesses across Udaipur, USA, Canada, Singapore, Australia, and the United Kingdom streamline everyday operations with reliable, skilled remote professionals.
             </p>
 
             <div className="pt-2 text-xs text-slate-300 space-y-1.5">
@@ -177,7 +177,7 @@ export default function Footer({ onOpenConsultation }: FooterProps): React.JSX.E
                 <div className="grid grid-cols-2 gap-x-2 gap-y-1.5 text-xs pt-1">
                   <div className="flex items-center gap-1.5 text-slate-200">
                     <span className="text-sm">🇮🇳</span>
-                    <strong className="text-white">Ajmer</strong>
+                    <strong className="text-white">Udaipur</strong>
                     <span className="text-[10px] text-slate-400">(Hub)</span>
                   </div>
                   <div className="flex items-center gap-1.5 text-slate-200">

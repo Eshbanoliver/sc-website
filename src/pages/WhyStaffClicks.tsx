@@ -66,7 +66,7 @@ export default function WhyStaffClicks({ onOpenConsultation }: WhyStaffClicksPro
     {
       criteria: "Accountability & Oversight",
       freelancer: "Self-reported, high risk of sudden disappearance or dropped tasks",
-      staffClicks: "Supervised delivery center in Ajmer with internal QA checks"
+      staffClicks: "Supervised delivery center in Udaipur with internal QA checks"
     },
     {
       criteria: "Data Security & NDAs",

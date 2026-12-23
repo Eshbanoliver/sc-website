@@ -189,7 +189,7 @@ export default function VAProfiles({ onOpenConsultation }: VAProfilesProps): Rea
           </span>
         </h2>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Explore profiles of pre-vetted, English-fluent operational specialists trained across industry standard software and synchronized to your exact business hours from our Ajmer delivery hub.
+          Explore profiles of pre-vetted, English-fluent operational specialists trained across industry standard software and synchronized to your exact business hours from our Udaipur delivery hub.
         </p>
       </div>
 

@@ -6,7 +6,7 @@ export default function GlobalMapGraphic(): React.JSX.Element {
     {
       flag: "🇮🇳",
       code: "IN",
-      name: "Ajmer",
+      name: "Udaipur",
       title: "Delivery & Operations Hub",
       tag: "Operations Hub",
       tagColor: "bg-[#2E8D9F]/25 text-[#3cb4cb] border-[#2E8D9F]/40",
@@ -107,7 +107,7 @@ export default function GlobalMapGraphic(): React.JSX.Element {
               <path d="M180 200 Q 280 160 380 220 T 520 240 T 680 190 T 820 220" stroke="#2E8D9F" strokeWidth="0.8" strokeDasharray="3 3" />
               <path d="M220 260 Q 340 220 460 270 T 620 280 T 750 250" stroke="#2E8D9F" strokeWidth="1" strokeDasharray="5 5" />
               
-              {/* Arched connecting vectors radiating from Ajmer Hub (approx 680, 180) */}
+              {/* Arched connecting vectors radiating from Udaipur Hub (approx 680, 180) */}
               {/* To North America (USA 260, 150 & Canada 280, 100) */}
               <path d="M 680 180 Q 470 60 280 100" stroke="url(#gradientVector)" strokeWidth="2" strokeLinecap="round" />
               <path d="M 680 180 Q 470 110 260 150" stroke="#FA7D3C" strokeWidth="1.8" strokeDasharray="5 5" opacity="0.8" />
@@ -142,7 +142,7 @@ export default function GlobalMapGraphic(): React.JSX.Element {
               <circle cx="480" cy="110" r="5" fill="#3cb4cb" />
               <circle cx="480" cy="110" r="12" stroke="#3cb4cb" strokeWidth="1.2" opacity="0.6" className="animate-ping" />
 
-              {/* Ajmer Hub */}
+              {/* Udaipur Hub */}
               <circle cx="680" cy="180" r="8" fill="#FA7D3C" />
               <circle cx="680" cy="180" r="20" stroke="#FA7D3C" strokeWidth="2" opacity="0.7" className="animate-ping" />
 
@@ -173,7 +173,7 @@ export default function GlobalMapGraphic(): React.JSX.Element {
 
             <div className="absolute top-1/2 right-1/4 -translate-y-1/2 bg-[#062644]/95 border border-[#FA7D3C] px-3 sm:px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-bold text-white shadow-xl flex items-center gap-2 ring-2 ring-[#FA7D3C]/30">
               <span className="w-2 h-2 rounded-full bg-[#FA7D3C] animate-ping"></span>
-              <span>Ajmer (Ops Hub)</span>
+              <span>Udaipur (Ops Hub)</span>
             </div>
 
             <div className="absolute bottom-16 right-16 sm:right-28 bg-[#062644]/90 border border-purple-400/40 px-2.5 sm:px-3 py-1 rounded-full text-[10px] sm:text-[11px] font-semibold text-purple-200 shadow-lg flex items-center gap-1.5">

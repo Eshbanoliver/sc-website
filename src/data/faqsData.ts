@@ -9,7 +9,7 @@ export const FAQS: FAQItem[] = [
   {
     category: "Coverage & Delivery",
     question: "Which countries and timezones does Staff Clicks support?",
-    answer: "Staff Clicks is built to serve businesses across Ajmer (India), the United States, Canada, Singapore, Australia, and the United Kingdom. Our remote professionals align their daily schedules to your local business hours across all timezones (EST, CST, PST, GMT, SGT, AEST, and IST) so you experience seamless real-time collaboration."
+    answer: "Staff Clicks is built to serve businesses across Udaipur (India), the United States, Canada, Singapore, Australia, and the United Kingdom. Our remote professionals align their daily schedules to your local business hours across all timezones (EST, CST, PST, GMT, SGT, AEST, and IST) so you experience seamless real-time collaboration."
   },
   {
     category: "Flexibility & Engagement",
