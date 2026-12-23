@@ -97,11 +97,11 @@ export default function Services({ onOpenConsultation }: ServicesProps): React.J
                 Discuss a Custom Role
               </button>
               <a
-                href="mailto:staffclicks@gmail.com"
+                href="mailto:info@staffclicks.us"
                 className="w-full py-3.5 px-6 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-sm border border-white/20 transition-all text-center flex items-center justify-center gap-2"
               >
                 <Mail className="w-4 h-4 text-[#FA7D3C]" />
-                staffclicks@gmail.com
+                info@staffclicks.us
               </a>
             </div>
           </div>

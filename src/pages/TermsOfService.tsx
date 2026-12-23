@@ -58,7 +58,7 @@ export default function TermsOfService(): React.JSX.Element {
           <div><strong>Staff Clicks</strong></div>
           <div>Headquarters & Operations Hub: FJ6P+2M7, Kachery Road, Hathi Bhata, Ajmer, Rajasthan 305001</div>
           <div>
-            General Inquiries: <a href="mailto:staffclicks@gmail.com" className="text-[#093965] font-semibold hover:underline">staffclicks@gmail.com</a>
+            General Inquiries: <a href="mailto:info@staffclicks.us" className="text-[#093965] font-semibold hover:underline">info@staffclicks.us</a>
           </div>
         </div>
       </div>

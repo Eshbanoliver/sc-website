@@ -226,11 +226,11 @@ export default function Footer({ onOpenConsultation }: FooterProps): React.JSX.E
                   Direct Inquiries:
                 </span>
                 <a
-                  href="mailto:staffclicks@gmail.com"
+                  href="mailto:info@staffclicks.us"
                   className="text-white hover:text-[#FA7D3C] font-bold text-sm flex items-center gap-1.5 transition-colors"
                 >
                   <Mail className="w-4 h-4 text-[#FA7D3C]" />
-                  staffclicks@gmail.com
+                  info@staffclicks.us
                 </a>
               </div>
 

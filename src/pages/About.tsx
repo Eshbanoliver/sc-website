@@ -65,7 +65,7 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
       ],
       social: {
         linkedin: "https://linkedin.com",
-        email: "mailto:staffclicks@gmail.com"
+        email: "mailto:info@staffclicks.us"
       }
     },
     {
@@ -84,7 +84,7 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
       ],
       social: {
         linkedin: "https://linkedin.com",
-        email: "mailto:staffclicks@gmail.com"
+        email: "mailto:info@staffclicks.us"
       }
     },
     {
@@ -103,7 +103,7 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
       ],
       social: {
         linkedin: "https://linkedin.com",
-        email: "mailto:staffclicks@gmail.com"
+        email: "mailto:info@staffclicks.us"
       }
     }
   ];
@@ -248,10 +248,10 @@ export default function About({ onOpenConsultation }: AboutProps): React.JSX.Ele
                   <div>
                     <span className="text-slate-400 block text-xs">Inquiries & Partnerships:</span>
                     <a 
-                      href="mailto:staffclicks@gmail.com"
+                      href="mailto:info@staffclicks.us"
                       className="font-semibold text-white hover:text-[#FA7D3C] transition-colors"
                     >
-                      staffclicks@gmail.com
+                      info@staffclicks.us
                     </a>
                   </div>
                 </div>

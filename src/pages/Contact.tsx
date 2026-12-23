@@ -72,10 +72,10 @@ export default function Contact(): React.JSX.Element {
                       General & B2B Inquiries
                     </span>
                     <a
-                      href="mailto:staffclicks@gmail.com"
+                      href="mailto:info@staffclicks.us"
                       className="text-base font-bold text-[#093965] hover:text-[#2E8D9F] transition-colors"
                     >
-                      staffclicks@gmail.com
+                      info@staffclicks.us
                     </a>
                     <p className="text-xs text-slate-500 mt-0.5">
                       Responses typically within 1 business day

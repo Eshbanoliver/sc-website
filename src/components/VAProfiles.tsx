@@ -349,11 +349,11 @@ export default function VAProfiles({ onOpenConsultation }: VAProfilesProps): Rea
             <ArrowRight className="w-4 h-4" />
           </button>
           <a
-            href="mailto:staffclicks@gmail.com"
+            href="mailto:info@staffclicks.us"
             className="w-full sm:w-auto px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold border border-white/20 transition-all text-center flex items-center justify-center gap-2"
           >
             <Mail className="w-4 h-4 text-[#FA7D3C]" />
-            <span>staffclicks@gmail.com</span>
+            <span>info@staffclicks.us</span>
           </a>
         </div>
       </div>
