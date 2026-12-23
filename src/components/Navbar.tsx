@@ -115,7 +115,7 @@ export default function Navbar({ onOpenConsultation }: NavbarProps): React.JSX.E
             </span>
             <span className="text-slate-500">•</span>
             <span className="text-slate-300 shrink-0">
-              <strong className="text-white">United Kingdom</strong>
+              <strong className="text-white">U.K.</strong>
             </span>
           </div>
 
